@@ -87,7 +87,7 @@ public class GamePanel extends JPanel implements KeyListener, ActionListener ,Mo
             begin=false;
 
         }
-        System.out.println(this.snake.waitTime);
+      //  System.out.println(this.snake.waitTime);
         timer=new Timer(this.snake.waitTime,this);
         repaint();
 

@@ -12,7 +12,5 @@ public class Main {
         Snake snake = new Snake();
         Food food = new Food(snake);
         frame.add(new GamePanel(snake,food));
-
-
     }
 }
